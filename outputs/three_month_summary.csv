@@ -1,0 +1,4 @@
+,billing_eff_pct,collection_eff_pct,collection_dues_pct,atc_loss_pct,input_matched_mu,lt_billed_mu,demand_cr,collected_cr,theft_suspects,estimated_bills,no_meter,outstanding_cr,lpsc_cr,zero_meter_feeders,matched_feeders
+March,89.8,72.0,46.0,35.3,139.4,125.2,214.7,154.6,76248,31554,320935,4096.0,2748.0,85,408
+April,91.0,76.7,33.4,30.2,176.3,160.5,240.1,184.0,66501,32808,321177,4136.0,2763.0,87,404
+May,82.1,76.3,34.5,37.4,276.4,227.0,285.5,217.7,60340,33114,321842,4195.0,2787.0,23,454

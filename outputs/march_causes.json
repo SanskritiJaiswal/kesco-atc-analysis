@@ -1,0 +1,12 @@
+{
+  "month": "March",
+  "theft_suspects": 76248,
+  "estimated_bills": 31554,
+  "no_meter": 320935,
+  "faulty_meters": 3578,
+  "prepaid": 278737,
+  "cash_payers": 221477,
+  "consumers_with_arrears": 605723,
+  "outstanding_cr": 4096.0,
+  "lpsc_cr": 2748.0
+}

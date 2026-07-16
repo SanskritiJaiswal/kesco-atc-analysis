@@ -1,0 +1,1856 @@
+{
+  "summary": [
+    {
+      "month": "March",
+      "billing_eff_pct": 89.8,
+      "collection_eff_pct": 72.0,
+      "collection_dues_pct": 46.0,
+      "atc_loss_pct": 35.3,
+      "input_matched_mu": 139.4,
+      "lt_billed_mu": 125.2,
+      "demand_cr": 214.7,
+      "collected_cr": 154.6,
+      "theft_suspects": 76248,
+      "estimated_bills": 31554,
+      "no_meter": 320935,
+      "outstanding_cr": 4096.0,
+      "lpsc_cr": 2748.0,
+      "zero_meter_feeders": 85,
+      "matched_feeders": 408
+    },
+    {
+      "month": "April",
+      "billing_eff_pct": 91.0,
+      "collection_eff_pct": 76.7,
+      "collection_dues_pct": 33.4,
+      "atc_loss_pct": 30.2,
+      "input_matched_mu": 176.3,
+      "lt_billed_mu": 160.5,
+      "demand_cr": 240.1,
+      "collected_cr": 184.0,
+      "theft_suspects": 66501,
+      "estimated_bills": 32808,
+      "no_meter": 321177,
+      "outstanding_cr": 4136.0,
+      "lpsc_cr": 2763.0,
+      "zero_meter_feeders": 87,
+      "matched_feeders": 404
+    },
+    {
+      "month": "May",
+      "billing_eff_pct": 82.1,
+      "collection_eff_pct": 76.3,
+      "collection_dues_pct": 34.5,
+      "atc_loss_pct": 37.4,
+      "input_matched_mu": 276.4,
+      "lt_billed_mu": 227.0,
+      "demand_cr": 285.5,
+      "collected_cr": 217.7,
+      "theft_suspects": 60340,
+      "estimated_bills": 33114,
+      "no_meter": 321842,
+      "outstanding_cr": 4195.0,
+      "lpsc_cr": 2787.0,
+      "zero_meter_feeders": 23,
+      "matched_feeders": 454
+    }
+  ],
+  "causes": [
+    {
+      "consumers": 1093344,
+      "in_service": 770950,
+      "theft_suspects": 76248,
+      "estimated_bills": 31554,
+      "no_meter": 320935,
+      "faulty_meters": 3578,
+      "prepaid": 278737,
+      "cash_payers": 221477,
+      "consumers_with_arrears": 605723,
+      "outstanding_cr": 4096.0,
+      "lpsc_cr": 2748.0,
+      "month": "March"
+    },
+    {
+      "consumers": 1096702,
+      "in_service": 773423,
+      "theft_suspects": 66501,
+      "estimated_bills": 32808,
+      "no_meter": 321177,
+      "faulty_meters": 3411,
+      "prepaid": 295810,
+      "cash_payers": 103345,
+      "consumers_with_arrears": 587107,
+      "outstanding_cr": 4136.0,
+      "lpsc_cr": 2763.0,
+      "month": "April"
+    },
+    {
+      "consumers": 1100263,
+      "in_service": 775788,
+      "theft_suspects": 60340,
+      "estimated_bills": 33114,
+      "no_meter": 321842,
+      "faulty_meters": 3179,
+      "prepaid": 142188,
+      "cash_payers": 208066,
+      "consumers_with_arrears": 604301,
+      "outstanding_cr": 4195.0,
+      "lpsc_cr": 2787.0,
+      "month": "May"
+    }
+  ],
+  "months": {
+    "March": {
+      "divisions": [
+        {
+          "div_code": "DIV501015",
+          "div_name": "ZAREEB CHOUKI",
+          "consumers": 55980,
+          "billing_eff": 100.0,
+          "coll_eff": 37.40508174292602,
+          "atc_loss": 62.59491825707397,
+          "theft_suspects": 4626,
+          "outstanding_cr": 76.7
+        },
+        {
+          "div_code": "DIV501013",
+          "div_name": "NAWABGANJ",
+          "consumers": 50077,
+          "billing_eff": 63.12998965793975,
+          "coll_eff": 60.92961476775027,
+          "atc_loss": 61.53514049849673,
+          "theft_suspects": 3798,
+          "outstanding_cr": 1279.7
+        },
+        {
+          "div_code": "DIV501011",
+          "div_name": "AALOO MANDI",
+          "consumers": 52684,
+          "billing_eff": 100.0,
+          "coll_eff": 38.646905204664,
+          "atc_loss": 61.35309479533599,
+          "theft_suspects": 2484,
+          "outstanding_cr": 222.1
+        },
+        {
+          "div_code": "DIV501012",
+          "div_name": "ELECTRICITY HOUSE",
+          "consumers": 77612,
+          "billing_eff": 100.0,
+          "coll_eff": 38.87590535756911,
+          "atc_loss": 61.12409464243089,
+          "theft_suspects": 6771,
+          "outstanding_cr": 659.9
+        },
+        {
+          "div_code": "DIV501021",
+          "div_name": "DADA NAGAR",
+          "consumers": 18352,
+          "billing_eff": 59.24275567540145,
+          "coll_eff": 88.75434582863635,
+          "atc_loss": 47.41947974944011,
+          "theft_suspects": 931,
+          "outstanding_cr": 218.3
+        },
+        {
+          "div_code": "DIV501023",
+          "div_name": "GUMTI",
+          "consumers": 32140,
+          "billing_eff": 77.12638512181125,
+          "coll_eff": 79.35789148314704,
+          "atc_loss": 38.79412699015895,
+          "theft_suspects": 1239,
+          "outstanding_cr": 164.0
+        },
+        {
+          "div_code": "DIV501044",
+          "div_name": "VIKAS NAGAR",
+          "consumers": 42944,
+          "billing_eff": 83.29103309746046,
+          "coll_eff": 74.87869923750938,
+          "atc_loss": 37.632757835138186,
+          "theft_suspects": 3320,
+          "outstanding_cr": 127.5
+        },
+        {
+          "div_code": "DIV501024",
+          "div_name": "KIDWAI NAGAR",
+          "consumers": 68086,
+          "billing_eff": 100.0,
+          "coll_eff": 63.58097986258476,
+          "atc_loss": 36.41902013741524,
+          "theft_suspects": 4845,
+          "outstanding_cr": 257.2
+        },
+        {
+          "div_code": "DIV501041",
+          "div_name": "KALYANPUR",
+          "consumers": 64740,
+          "billing_eff": 100.0,
+          "coll_eff": 72.20327380055525,
+          "atc_loss": 27.796726199444745,
+          "theft_suspects": 5982,
+          "outstanding_cr": 128.4
+        },
+        {
+          "div_code": "DIV501031",
+          "div_name": "DAHELI SUJANPUR",
+          "consumers": 77067,
+          "billing_eff": 100.0,
+          "coll_eff": 74.17221366383518,
+          "atc_loss": 25.827786336164817,
+          "theft_suspects": 6363,
+          "outstanding_cr": 170.9
+        },
+        {
+          "div_code": "DIV501032",
+          "div_name": "HANSPURAM",
+          "consumers": 60217,
+          "billing_eff": 100.0,
+          "coll_eff": 74.9175658502895,
+          "atc_loss": 25.082434149710497,
+          "theft_suspects": 4793,
+          "outstanding_cr": 93.5
+        },
+        {
+          "div_code": "DIV501026",
+          "div_name": "WORLDBANK BARRA",
+          "consumers": 48773,
+          "billing_eff": 100.0,
+          "coll_eff": 75.01991544218562,
+          "atc_loss": 24.980084557814376,
+          "theft_suspects": 3969,
+          "outstanding_cr": 135.8
+        },
+        {
+          "div_code": "DIV501035",
+          "div_name": "NAUBASTA",
+          "consumers": 54876,
+          "billing_eff": 100.0,
+          "coll_eff": 76.29557850944401,
+          "atc_loss": 23.704421490555983,
+          "theft_suspects": 5024,
+          "outstanding_cr": 132.8
+        },
+        {
+          "div_code": "DIV501014",
+          "div_name": "PHOOL BAGH",
+          "consumers": 79533,
+          "billing_eff": 100.0,
+          "coll_eff": 76.32787464388025,
+          "atc_loss": 23.67212535611976,
+          "theft_suspects": 3306,
+          "outstanding_cr": -990.9
+        },
+        {
+          "div_code": "DIV501042",
+          "div_name": "RATANPUR",
+          "consumers": 58011,
+          "billing_eff": 100.0,
+          "coll_eff": 76.45205596228651,
+          "atc_loss": 23.5479440377135,
+          "theft_suspects": 5361,
+          "outstanding_cr": 138.2
+        },
+        {
+          "div_code": "DIV501025",
+          "div_name": "PARAG DAIRY",
+          "consumers": 34822,
+          "billing_eff": 100.0,
+          "coll_eff": 77.56914040483132,
+          "atc_loss": 22.430859595168684,
+          "theft_suspects": 1535,
+          "outstanding_cr": 100.5
+        },
+        {
+          "div_code": "DIV501034",
+          "div_name": "JAJMAU",
+          "consumers": 49525,
+          "billing_eff": 98.12037660518308,
+          "coll_eff": 80.16522389274583,
+          "atc_loss": 21.341580410049588,
+          "theft_suspects": 1939,
+          "outstanding_cr": 581.7
+        },
+        {
+          "div_code": "DIV501033",
+          "div_name": "HARRIS GANJ",
+          "consumers": 69087,
+          "billing_eff": 100.0,
+          "coll_eff": 78.7190689613587,
+          "atc_loss": 21.280931038641302,
+          "theft_suspects": 2951,
+          "outstanding_cr": 288.7
+        },
+        {
+          "div_code": "DIV501043",
+          "div_name": "SARVODAYA NAGAR",
+          "consumers": 49293,
+          "billing_eff": 100.0,
+          "coll_eff": 78.98018150001546,
+          "atc_loss": 21.01981849998453,
+          "theft_suspects": 3821,
+          "outstanding_cr": 120.7
+        },
+        {
+          "div_code": "DIV501022",
+          "div_name": "GOVIND NAGAR",
+          "consumers": 49525,
+          "billing_eff": 100.0,
+          "coll_eff": 81.26423405270991,
+          "atc_loss": 18.73576594729009,
+          "theft_suspects": 3190,
+          "outstanding_cr": 190.0
+        }
+      ],
+      "feeders": [
+        {
+          "feeder": "GOLF CLUB",
+          "consumers": 68,
+          "billing_eff": 3.803130474006691,
+          "coll_eff": 81.56093905864007,
+          "atc_loss": 96.89813107177484,
+          "theft_suspects": 6
+        },
+        {
+          "feeder": "BARSANA",
+          "consumers": 977,
+          "billing_eff": 7.681622698785018,
+          "coll_eff": 42.781497838183626,
+          "atc_loss": 96.71368675118184,
+          "theft_suspects": 98
+        },
+        {
+          "feeder": "DAV COLLEGE",
+          "consumers": 531,
+          "billing_eff": 4.801940965781123,
+          "coll_eff": 70.75947644909031,
+          "atc_loss": 96.6021717132189,
+          "theft_suspects": 82
+        },
+        {
+          "feeder": "GUJRATI SCHOOL",
+          "consumers": 972,
+          "billing_eff": 4.968951781859022,
+          "coll_eff": 84.97587356641331,
+          "atc_loss": 95.77758981627144,
+          "theft_suspects": 226
+        },
+        {
+          "feeder": "JK JUTE MILL",
+          "consumers": 508,
+          "billing_eff": 12.718562805498149,
+          "coll_eff": 92.66553312709677,
+          "atc_loss": 88.2142759701805,
+          "theft_suspects": 21
+        },
+        {
+          "feeder": "HYUNDAI / G 29",
+          "consumers": 177,
+          "billing_eff": 15.90417269313044,
+          "coll_eff": 96.08989922124869,
+          "atc_loss": 84.7176964871976,
+          "theft_suspects": 11
+        },
+        {
+          "feeder": "LAXMI PURWA",
+          "consumers": 6099,
+          "billing_eff": 100.0,
+          "coll_eff": 15.453480556052517,
+          "atc_loss": 84.54651944394749,
+          "theft_suspects": 404
+        },
+        {
+          "feeder": "E-BLOCK G27",
+          "consumers": 86,
+          "billing_eff": 18.26763233940411,
+          "coll_eff": 97.63000502013082,
+          "atc_loss": 82.16530962998073,
+          "theft_suspects": 4
+        },
+        {
+          "feeder": "THANA FEEDER",
+          "consumers": 5815,
+          "billing_eff": 100.0,
+          "coll_eff": 19.11810743468396,
+          "atc_loss": 80.88189256531604,
+          "theft_suspects": 237
+        },
+        {
+          "feeder": "TILAK NAGAR",
+          "consumers": 753,
+          "billing_eff": 100.0,
+          "coll_eff": 20.16919230428069,
+          "atc_loss": 79.8308076957193,
+          "theft_suspects": 56
+        },
+        {
+          "feeder": "AFEEM KOTHI",
+          "consumers": 1451,
+          "billing_eff": 82.73083445179306,
+          "coll_eff": 24.86814597382606,
+          "atc_loss": 79.42637532316373,
+          "theft_suspects": 37
+        },
+        {
+          "feeder": "BURF KHANA",
+          "consumers": 1773,
+          "billing_eff": 72.32193510723283,
+          "coll_eff": 29.89078075887669,
+          "atc_loss": 78.38240893651997,
+          "theft_suspects": 142
+        },
+        {
+          "feeder": "INDUSTRIAL ESTATE",
+          "consumers": 313,
+          "billing_eff": 30.54374760661445,
+          "coll_eff": 71.25739387383213,
+          "atc_loss": 78.23532146412558,
+          "theft_suspects": 16
+        },
+        {
+          "feeder": "GWALTOLI",
+          "consumers": 6691,
+          "billing_eff": 100.0,
+          "coll_eff": 22.17167380211885,
+          "atc_loss": 77.82832619788115,
+          "theft_suspects": 536
+        },
+        {
+          "feeder": "SHYAM NAGAR",
+          "consumers": 2626,
+          "billing_eff": 34.37824984189202,
+          "coll_eff": 68.62088971937986,
+          "atc_loss": 76.4093390885424,
+          "theft_suspects": 244
+        },
+        {
+          "feeder": "TEEN KHAMBA",
+          "consumers": 314,
+          "billing_eff": 26.76347708908463,
+          "coll_eff": 89.00555201923198,
+          "atc_loss": 76.17901947731954,
+          "theft_suspects": 21
+        },
+        {
+          "feeder": "DKP-68",
+          "consumers": 2439,
+          "billing_eff": 100.0,
+          "coll_eff": 24.81166691343569,
+          "atc_loss": 75.18833308656431,
+          "theft_suspects": 156
+        },
+        {
+          "feeder": "MAHABALIPURAM",
+          "consumers": 870,
+          "billing_eff": 100.0,
+          "coll_eff": 24.966319997014264,
+          "atc_loss": 75.03368000298573,
+          "theft_suspects": 133
+        },
+        {
+          "feeder": "GALLA GODAM",
+          "consumers": 744,
+          "billing_eff": 30.903631225069788,
+          "coll_eff": 82.73677616013146,
+          "atc_loss": 74.43133180796153,
+          "theft_suspects": 27
+        },
+        {
+          "feeder": "HUMAYUN BAGH",
+          "consumers": 7021,
+          "billing_eff": 100.0,
+          "coll_eff": 25.83612354072678,
+          "atc_loss": 74.16387645927323,
+          "theft_suspects": 130
+        }
+      ],
+      "exception_reasons": [
+        {
+          "reason": "Meter not downloadable",
+          "count": 262064
+        },
+        {
+          "reason": "Port Dirty/port Faulty",
+          "count": 40286
+        },
+        {
+          "reason": "On height/non accessible",
+          "count": 14566
+        },
+        {
+          "reason": "Port not Available",
+          "count": 8024
+        },
+        {
+          "reason": "Seal at Optical port",
+          "count": 5554
+        }
+      ],
+      "payment_modes": [
+        {
+          "mode": "CASH",
+          "count": 221477
+        },
+        {
+          "mode": "IPYG",
+          "count": 150432
+        },
+        {
+          "mode": "UPI",
+          "count": 71644
+        },
+        {
+          "mode": "CCRD",
+          "count": 50313
+        },
+        {
+          "mode": "OTHS",
+          "count": 7416
+        },
+        {
+          "mode": "NEFT",
+          "count": 2401
+        },
+        {
+          "mode": "EWALET01",
+          "count": 2271
+        },
+        {
+          "mode": "P001",
+          "count": 1837
+        }
+      ],
+      "causes_by_division": [
+        {
+          "div_code": "DIV501012",
+          "div_name": "ELECTRICITY HOUSE",
+          "theft_suspects": 6771,
+          "theft_pct": 8.7,
+          "no_meter": 33954,
+          "estimated_bills": 927
+        },
+        {
+          "div_code": "DIV501031",
+          "div_name": "DAHELI SUJANPUR",
+          "theft_suspects": 6363,
+          "theft_pct": 8.3,
+          "no_meter": 12697,
+          "estimated_bills": 2427
+        },
+        {
+          "div_code": "DIV501041",
+          "div_name": "KALYANPUR",
+          "theft_suspects": 5982,
+          "theft_pct": 9.2,
+          "no_meter": 9413,
+          "estimated_bills": 2392
+        },
+        {
+          "div_code": "DIV501042",
+          "div_name": "RATANPUR",
+          "theft_suspects": 5361,
+          "theft_pct": 9.2,
+          "no_meter": 11906,
+          "estimated_bills": 2039
+        },
+        {
+          "div_code": "DIV501035",
+          "div_name": "NAUBASTA",
+          "theft_suspects": 5024,
+          "theft_pct": 9.2,
+          "no_meter": 13284,
+          "estimated_bills": 958
+        },
+        {
+          "div_code": "DIV501024",
+          "div_name": "KIDWAI NAGAR",
+          "theft_suspects": 4845,
+          "theft_pct": 7.1,
+          "no_meter": 22882,
+          "estimated_bills": 2976
+        },
+        {
+          "div_code": "DIV501032",
+          "div_name": "HANSPURAM",
+          "theft_suspects": 4793,
+          "theft_pct": 8.0,
+          "no_meter": 9284,
+          "estimated_bills": 1925
+        },
+        {
+          "div_code": "DIV501015",
+          "div_name": "ZAREEB CHOUKI",
+          "theft_suspects": 4626,
+          "theft_pct": 8.3,
+          "no_meter": 27716,
+          "estimated_bills": 406
+        },
+        {
+          "div_code": "DIV501026",
+          "div_name": "WORLDBANK BARRA",
+          "theft_suspects": 3969,
+          "theft_pct": 8.1,
+          "no_meter": 7096,
+          "estimated_bills": 1590
+        },
+        {
+          "div_code": "DIV501043",
+          "div_name": "SARVODAYA NAGAR",
+          "theft_suspects": 3821,
+          "theft_pct": 7.8,
+          "no_meter": 13744,
+          "estimated_bills": 1239
+        },
+        {
+          "div_code": "DIV501013",
+          "div_name": "NAWABGANJ",
+          "theft_suspects": 3798,
+          "theft_pct": 7.6,
+          "no_meter": 15896,
+          "estimated_bills": 1309
+        },
+        {
+          "div_code": "DIV501044",
+          "div_name": "VIKAS NAGAR",
+          "theft_suspects": 3320,
+          "theft_pct": 7.7,
+          "no_meter": 8298,
+          "estimated_bills": 1863
+        },
+        {
+          "div_code": "DIV501014",
+          "div_name": "PHOOL BAGH",
+          "theft_suspects": 3306,
+          "theft_pct": 4.2,
+          "no_meter": 35888,
+          "estimated_bills": 2598
+        },
+        {
+          "div_code": "DIV501022",
+          "div_name": "GOVIND NAGAR",
+          "theft_suspects": 3190,
+          "theft_pct": 6.4,
+          "no_meter": 12021,
+          "estimated_bills": 2014
+        },
+        {
+          "div_code": "DIV501033",
+          "div_name": "HARRIS GANJ",
+          "theft_suspects": 2951,
+          "theft_pct": 4.3,
+          "no_meter": 20177,
+          "estimated_bills": 2164
+        },
+        {
+          "div_code": "DIV501011",
+          "div_name": "AALOO MANDI",
+          "theft_suspects": 2484,
+          "theft_pct": 4.7,
+          "no_meter": 22245,
+          "estimated_bills": 878
+        },
+        {
+          "div_code": "DIV501034",
+          "div_name": "JAJMAU",
+          "theft_suspects": 1939,
+          "theft_pct": 3.9,
+          "no_meter": 12228,
+          "estimated_bills": 1489
+        },
+        {
+          "div_code": "DIV501025",
+          "div_name": "PARAG DAIRY",
+          "theft_suspects": 1535,
+          "theft_pct": 4.4,
+          "no_meter": 13587,
+          "estimated_bills": 922
+        },
+        {
+          "div_code": "DIV501023",
+          "div_name": "GUMTI",
+          "theft_suspects": 1239,
+          "theft_pct": 3.9,
+          "no_meter": 13842,
+          "estimated_bills": 893
+        },
+        {
+          "div_code": "DIV501021",
+          "div_name": "DADA NAGAR",
+          "theft_suspects": 931,
+          "theft_pct": 5.1,
+          "no_meter": 4777,
+          "estimated_bills": 545
+        }
+      ]
+    },
+    "April": {
+      "divisions": [
+        {
+          "div_code": "DIV501013",
+          "div_name": "NAWABGANJ",
+          "consumers": 50188,
+          "billing_eff": 67.16413001512281,
+          "coll_eff": 67.68165992335098,
+          "atc_loss": 54.54220193268728,
+          "theft_suspects": 3230,
+          "outstanding_cr": 1293.1
+        },
+        {
+          "div_code": "DIV501021",
+          "div_name": "DADA NAGAR",
+          "consumers": 18378,
+          "billing_eff": 59.035623762391175,
+          "coll_eff": 85.78756663456134,
+          "atc_loss": 49.354774926709744,
+          "theft_suspects": 938,
+          "outstanding_cr": 221.5
+        },
+        {
+          "div_code": "DIV501034",
+          "div_name": "JAJMAU",
+          "consumers": 49751,
+          "billing_eff": 66.04542818061235,
+          "coll_eff": 80.71165330983465,
+          "atc_loss": 46.69364297986833,
+          "theft_suspects": 1824,
+          "outstanding_cr": 584.8
+        },
+        {
+          "div_code": "DIV501012",
+          "div_name": "ELECTRICITY HOUSE",
+          "consumers": 77801,
+          "billing_eff": 100.0,
+          "coll_eff": 59.01859711911678,
+          "atc_loss": 40.98140288088322,
+          "theft_suspects": 4941,
+          "outstanding_cr": 662.9
+        },
+        {
+          "div_code": "DIV501015",
+          "div_name": "ZAREEB CHOUKI",
+          "consumers": 56134,
+          "billing_eff": 100.0,
+          "coll_eff": 66.37906082519113,
+          "atc_loss": 33.620939174808875,
+          "theft_suspects": 3340,
+          "outstanding_cr": 77.3
+        },
+        {
+          "div_code": "DIV501023",
+          "div_name": "GUMTI",
+          "consumers": 32176,
+          "billing_eff": 82.23750901762925,
+          "coll_eff": 80.96383178841226,
+          "atc_loss": 33.41736153198629,
+          "theft_suspects": 1014,
+          "outstanding_cr": 163.7
+        },
+        {
+          "div_code": "DIV501024",
+          "div_name": "KIDWAI NAGAR",
+          "consumers": 68270,
+          "billing_eff": 100.0,
+          "coll_eff": 69.72360321712172,
+          "atc_loss": 30.27639678287828,
+          "theft_suspects": 4165,
+          "outstanding_cr": 259.3
+        },
+        {
+          "div_code": "DIV501011",
+          "div_name": "AALOO MANDI",
+          "consumers": 52730,
+          "billing_eff": 100.0,
+          "coll_eff": 69.94916517023353,
+          "atc_loss": 30.050834829766472,
+          "theft_suspects": 2532,
+          "outstanding_cr": 223.2
+        },
+        {
+          "div_code": "DIV501041",
+          "div_name": "KALYANPUR",
+          "consumers": 64989,
+          "billing_eff": 100.0,
+          "coll_eff": 74.7638140319144,
+          "atc_loss": 25.23618596808561,
+          "theft_suspects": 5398,
+          "outstanding_cr": 128.4
+        },
+        {
+          "div_code": "DIV501026",
+          "div_name": "WORLDBANK BARRA",
+          "consumers": 48966,
+          "billing_eff": 100.0,
+          "coll_eff": 75.29325153697086,
+          "atc_loss": 24.706748463029136,
+          "theft_suspects": 3379,
+          "outstanding_cr": 135.8
+        },
+        {
+          "div_code": "DIV501031",
+          "div_name": "DAHELI SUJANPUR",
+          "consumers": 77397,
+          "billing_eff": 100.0,
+          "coll_eff": 75.45980460611847,
+          "atc_loss": 24.540195393881536,
+          "theft_suspects": 5893,
+          "outstanding_cr": 172.1
+        },
+        {
+          "div_code": "DIV501044",
+          "div_name": "VIKAS NAGAR",
+          "consumers": 43226,
+          "billing_eff": 100.0,
+          "coll_eff": 75.53438193933036,
+          "atc_loss": 24.46561806066964,
+          "theft_suspects": 3088,
+          "outstanding_cr": 127.5
+        },
+        {
+          "div_code": "DIV501014",
+          "div_name": "PHOOL BAGH",
+          "consumers": 79698,
+          "billing_eff": 100.0,
+          "coll_eff": 77.90459240905656,
+          "atc_loss": 22.09540759094344,
+          "theft_suspects": 2569,
+          "outstanding_cr": -986.8
+        },
+        {
+          "div_code": "DIV501033",
+          "div_name": "HARRIS GANJ",
+          "consumers": 69261,
+          "billing_eff": 100.0,
+          "coll_eff": 79.08259649383938,
+          "atc_loss": 20.917403506160625,
+          "theft_suspects": 3004,
+          "outstanding_cr": 289.8
+        },
+        {
+          "div_code": "DIV501032",
+          "div_name": "HANSPURAM",
+          "consumers": 60434,
+          "billing_eff": 100.0,
+          "coll_eff": 79.14368365364307,
+          "atc_loss": 20.85631634635693,
+          "theft_suspects": 3742,
+          "outstanding_cr": 93.9
+        },
+        {
+          "div_code": "DIV501042",
+          "div_name": "RATANPUR",
+          "consumers": 58287,
+          "billing_eff": 100.0,
+          "coll_eff": 79.65514157986979,
+          "atc_loss": 20.34485842013021,
+          "theft_suspects": 5194,
+          "outstanding_cr": 145.4
+        },
+        {
+          "div_code": "DIV501022",
+          "div_name": "GOVIND NAGAR",
+          "consumers": 49586,
+          "billing_eff": 100.0,
+          "coll_eff": 80.18965910505263,
+          "atc_loss": 19.810340894947377,
+          "theft_suspects": 3369,
+          "outstanding_cr": 190.9
+        },
+        {
+          "div_code": "DIV501043",
+          "div_name": "SARVODAYA NAGAR",
+          "consumers": 49444,
+          "billing_eff": 100.0,
+          "coll_eff": 80.32764940600039,
+          "atc_loss": 19.67235059399961,
+          "theft_suspects": 3118,
+          "outstanding_cr": 120.7
+        },
+        {
+          "div_code": "DIV501025",
+          "div_name": "PARAG DAIRY",
+          "consumers": 34878,
+          "billing_eff": 100.0,
+          "coll_eff": 80.98808311046164,
+          "atc_loss": 19.01191688953836,
+          "theft_suspects": 1314,
+          "outstanding_cr": 100.9
+        },
+        {
+          "div_code": "DIV501035",
+          "div_name": "NAUBASTA",
+          "consumers": 55108,
+          "billing_eff": 100.0,
+          "coll_eff": 81.0396238820877,
+          "atc_loss": 18.960376117912304,
+          "theft_suspects": 4449,
+          "outstanding_cr": 132.0
+        }
+      ],
+      "feeders": [
+        {
+          "feeder": "GOLF CLUB",
+          "consumers": 69,
+          "billing_eff": 2.004751415628539,
+          "coll_eff": 87.90792712354012,
+          "atc_loss": 98.23766458654111,
+          "theft_suspects": 5
+        },
+        {
+          "feeder": "UPSIDC PARK",
+          "consumers": 92,
+          "billing_eff": 2.2855175829618624,
+          "coll_eff": 78.01546103579162,
+          "atc_loss": 98.21694292059824,
+          "theft_suspects": 1
+        },
+        {
+          "feeder": "KESA COLONY",
+          "consumers": 172,
+          "billing_eff": 7.317846648555746,
+          "coll_eff": 81.5121631642688,
+          "atc_loss": 94.03506489971826,
+          "theft_suspects": 39
+        },
+        {
+          "feeder": "TAIL MILL",
+          "consumers": 1127,
+          "billing_eff": 7.266602679358979,
+          "coll_eff": 94.970968037878,
+          "atc_loss": 93.0988370919464,
+          "theft_suspects": 34
+        },
+        {
+          "feeder": "ALISHAN FEEDER",
+          "consumers": 3934,
+          "billing_eff": 13.25586112643043,
+          "coll_eff": 80.48756277696121,
+          "atc_loss": 89.33068045423751,
+          "theft_suspects": 75
+        },
+        {
+          "feeder": "JK JUTE MILL",
+          "consumers": 509,
+          "billing_eff": 14.286076342173107,
+          "coll_eff": 80.49353244889096,
+          "atc_loss": 88.50063250383955,
+          "theft_suspects": 17
+        },
+        {
+          "feeder": "REGEANCY HOSPITAL",
+          "consumers": 83,
+          "billing_eff": 13.121473116977477,
+          "coll_eff": 93.79748337254676,
+          "atc_loss": 87.69238843486986,
+          "theft_suspects": 7
+        },
+        {
+          "feeder": "BEEMA CHAURAHA",
+          "consumers": 2396,
+          "billing_eff": 14.9386389506867,
+          "coll_eff": 86.49912114880036,
+          "atc_loss": 87.07820859606363,
+          "theft_suspects": 81
+        },
+        {
+          "feeder": "HYUNDAI / G 29",
+          "consumers": 177,
+          "billing_eff": 18.3564776977319,
+          "coll_eff": 97.49555127901718,
+          "atc_loss": 82.10325087318644,
+          "theft_suspects": 8
+        },
+        {
+          "feeder": "E-BLOCK G27",
+          "consumers": 86,
+          "billing_eff": 18.27563746046261,
+          "coll_eff": 98.16871771315346,
+          "atc_loss": 82.05904105115913,
+          "theft_suspects": 3
+        },
+        {
+          "feeder": "GALLA GODAM",
+          "consumers": 753,
+          "billing_eff": 27.0644480152986,
+          "coll_eff": 85.12265409121822,
+          "atc_loss": 76.9620235342398,
+          "theft_suspects": 26
+        },
+        {
+          "feeder": "BAJRANGBALI",
+          "consumers": 119,
+          "billing_eff": 23.39879028730345,
+          "coll_eff": 99.30808111174814,
+          "atc_loss": 76.76311036231684,
+          "theft_suspects": 2
+        },
+        {
+          "feeder": "SHYAM NAGAR",
+          "consumers": 2635,
+          "billing_eff": 33.92658069031569,
+          "coll_eff": 71.82507956376747,
+          "atc_loss": 75.63220642591499,
+          "theft_suspects": 231
+        },
+        {
+          "feeder": "FIRE BRIGADE FEEDER",
+          "consumers": 601,
+          "billing_eff": 25.55092754514077,
+          "coll_eff": 96.03667514263483,
+          "atc_loss": 75.46173871754316,
+          "theft_suspects": 18
+        },
+        {
+          "feeder": "DURGA MANDIR",
+          "consumers": 390,
+          "billing_eff": 37.886178482023006,
+          "coll_eff": 68.7766266082877,
+          "atc_loss": 73.9431644892696,
+          "theft_suspects": 17
+        },
+        {
+          "feeder": "TEEN KHAMBA",
+          "consumers": 314,
+          "billing_eff": 29.43154957881376,
+          "coll_eff": 89.96734701595187,
+          "atc_loss": 73.52121565825671,
+          "theft_suspects": 22
+        },
+        {
+          "feeder": "CANAL",
+          "consumers": 207,
+          "billing_eff": 28.17668208459115,
+          "coll_eff": 97.9735305315033,
+          "atc_loss": 72.39430977508847,
+          "theft_suspects": 12
+        },
+        {
+          "feeder": "NAYA GANJ",
+          "consumers": 2180,
+          "billing_eff": 97.10583451411028,
+          "coll_eff": 29.19396959261175,
+          "atc_loss": 71.65095219929876,
+          "theft_suspects": 31
+        },
+        {
+          "feeder": "INDUSTRIAL ESTATE",
+          "consumers": 313,
+          "billing_eff": 30.848679212867523,
+          "coll_eff": 97.44697277721234,
+          "atc_loss": 69.93889596530742,
+          "theft_suspects": 17
+        },
+        {
+          "feeder": "LPG 3",
+          "consumers": 198,
+          "billing_eff": 33.57514402805545,
+          "coll_eff": 96.6999235010804,
+          "atc_loss": 67.53286140949282,
+          "theft_suspects": 31
+        }
+      ],
+      "exception_reasons": [
+        {
+          "reason": "Meter not downloadable",
+          "count": 253994
+        },
+        {
+          "reason": "Port Dirty/port Faulty",
+          "count": 39000
+        },
+        {
+          "reason": "On height/non accessible",
+          "count": 15893
+        },
+        {
+          "reason": "Port not Available",
+          "count": 8581
+        },
+        {
+          "reason": "Seal at Optical port",
+          "count": 5251
+        }
+      ],
+      "payment_modes": [
+        {
+          "mode": "BD002",
+          "count": 137980
+        },
+        {
+          "mode": "EWALET01",
+          "count": 120636
+        },
+        {
+          "mode": "CASH",
+          "count": 103345
+        },
+        {
+          "mode": "P001",
+          "count": 91208
+        },
+        {
+          "mode": "PAYU001",
+          "count": 64600
+        },
+        {
+          "mode": "ICICNR01",
+          "count": 1907
+        },
+        {
+          "mode": "UPI",
+          "count": 877
+        },
+        {
+          "mode": "BNKD",
+          "count": 808
+        }
+      ],
+      "causes_by_division": [
+        {
+          "div_code": "DIV501031",
+          "div_name": "DAHELI SUJANPUR",
+          "theft_suspects": 5893,
+          "theft_pct": 7.6,
+          "no_meter": 12728,
+          "estimated_bills": 2109
+        },
+        {
+          "div_code": "DIV501041",
+          "div_name": "KALYANPUR",
+          "theft_suspects": 5398,
+          "theft_pct": 8.3,
+          "no_meter": 9431,
+          "estimated_bills": 2410
+        },
+        {
+          "div_code": "DIV501042",
+          "div_name": "RATANPUR",
+          "theft_suspects": 5194,
+          "theft_pct": 8.9,
+          "no_meter": 11774,
+          "estimated_bills": 2159
+        },
+        {
+          "div_code": "DIV501012",
+          "div_name": "ELECTRICITY HOUSE",
+          "theft_suspects": 4941,
+          "theft_pct": 6.4,
+          "no_meter": 33978,
+          "estimated_bills": 1061
+        },
+        {
+          "div_code": "DIV501035",
+          "div_name": "NAUBASTA",
+          "theft_suspects": 4449,
+          "theft_pct": 8.1,
+          "no_meter": 13300,
+          "estimated_bills": 1014
+        },
+        {
+          "div_code": "DIV501024",
+          "div_name": "KIDWAI NAGAR",
+          "theft_suspects": 4165,
+          "theft_pct": 6.1,
+          "no_meter": 22910,
+          "estimated_bills": 3091
+        },
+        {
+          "div_code": "DIV501032",
+          "div_name": "HANSPURAM",
+          "theft_suspects": 3742,
+          "theft_pct": 6.2,
+          "no_meter": 9305,
+          "estimated_bills": 1962
+        },
+        {
+          "div_code": "DIV501026",
+          "div_name": "WORLDBANK BARRA",
+          "theft_suspects": 3379,
+          "theft_pct": 6.9,
+          "no_meter": 7099,
+          "estimated_bills": 1638
+        },
+        {
+          "div_code": "DIV501022",
+          "div_name": "GOVIND NAGAR",
+          "theft_suspects": 3369,
+          "theft_pct": 6.8,
+          "no_meter": 12035,
+          "estimated_bills": 1858
+        },
+        {
+          "div_code": "DIV501015",
+          "div_name": "ZAREEB CHOUKI",
+          "theft_suspects": 3340,
+          "theft_pct": 6.0,
+          "no_meter": 27733,
+          "estimated_bills": 527
+        },
+        {
+          "div_code": "DIV501013",
+          "div_name": "NAWABGANJ",
+          "theft_suspects": 3230,
+          "theft_pct": 6.4,
+          "no_meter": 15936,
+          "estimated_bills": 1372
+        },
+        {
+          "div_code": "DIV501043",
+          "div_name": "SARVODAYA NAGAR",
+          "theft_suspects": 3118,
+          "theft_pct": 6.3,
+          "no_meter": 13758,
+          "estimated_bills": 1457
+        },
+        {
+          "div_code": "DIV501044",
+          "div_name": "VIKAS NAGAR",
+          "theft_suspects": 3088,
+          "theft_pct": 7.1,
+          "no_meter": 8316,
+          "estimated_bills": 1907
+        },
+        {
+          "div_code": "DIV501033",
+          "div_name": "HARRIS GANJ",
+          "theft_suspects": 3004,
+          "theft_pct": 4.3,
+          "no_meter": 20194,
+          "estimated_bills": 2308
+        },
+        {
+          "div_code": "DIV501014",
+          "div_name": "PHOOL BAGH",
+          "theft_suspects": 2569,
+          "theft_pct": 3.2,
+          "no_meter": 35923,
+          "estimated_bills": 2958
+        },
+        {
+          "div_code": "DIV501011",
+          "div_name": "AALOO MANDI",
+          "theft_suspects": 2532,
+          "theft_pct": 4.8,
+          "no_meter": 22262,
+          "estimated_bills": 949
+        },
+        {
+          "div_code": "DIV501034",
+          "div_name": "JAJMAU",
+          "theft_suspects": 1824,
+          "theft_pct": 3.7,
+          "no_meter": 12239,
+          "estimated_bills": 1515
+        },
+        {
+          "div_code": "DIV501025",
+          "div_name": "PARAG DAIRY",
+          "theft_suspects": 1314,
+          "theft_pct": 3.8,
+          "no_meter": 13599,
+          "estimated_bills": 1023
+        },
+        {
+          "div_code": "DIV501023",
+          "div_name": "GUMTI",
+          "theft_suspects": 1014,
+          "theft_pct": 3.2,
+          "no_meter": 13858,
+          "estimated_bills": 897
+        },
+        {
+          "div_code": "DIV501021",
+          "div_name": "DADA NAGAR",
+          "theft_suspects": 938,
+          "theft_pct": 5.1,
+          "no_meter": 4799,
+          "estimated_bills": 593
+        }
+      ]
+    },
+    "May": {
+      "divisions": [
+        {
+          "div_code": "DIV501021",
+          "div_name": "DADA NAGAR",
+          "consumers": 18430,
+          "billing_eff": 35.69329265104278,
+          "coll_eff": 89.16844833499623,
+          "atc_loss": 68.17284478339592,
+          "theft_suspects": 932,
+          "outstanding_cr": 219.7
+        },
+        {
+          "div_code": "DIV501025",
+          "div_name": "PARAG DAIRY",
+          "consumers": 34935,
+          "billing_eff": 40.31420288375341,
+          "coll_eff": 82.57971545489767,
+          "atc_loss": 66.70864597068629,
+          "theft_suspects": 1234,
+          "outstanding_cr": 101.7
+        },
+        {
+          "div_code": "DIV501013",
+          "div_name": "NAWABGANJ",
+          "consumers": 50282,
+          "billing_eff": 84.80730954115187,
+          "coll_eff": 56.11403052312026,
+          "atc_loss": 52.41120043824097,
+          "theft_suspects": 3341,
+          "outstanding_cr": 1312.5
+        },
+        {
+          "div_code": "DIV501041",
+          "div_name": "KALYANPUR",
+          "consumers": 65271,
+          "billing_eff": 71.10137605615347,
+          "coll_eff": 76.8081768698956,
+          "atc_loss": 45.38832932186004,
+          "theft_suspects": 4497,
+          "outstanding_cr": 130.5
+        },
+        {
+          "div_code": "DIV501011",
+          "div_name": "AALOO MANDI",
+          "consumers": 52855,
+          "billing_eff": 83.8795041319086,
+          "coll_eff": 69.49910634098079,
+          "atc_loss": 41.70449422507747,
+          "theft_suspects": 2550,
+          "outstanding_cr": 224.5
+        },
+        {
+          "div_code": "DIV501012",
+          "div_name": "ELECTRICITY HOUSE",
+          "consumers": 77987,
+          "billing_eff": 93.7450176933475,
+          "coll_eff": 64.75971909856683,
+          "atc_loss": 39.29098987288637,
+          "theft_suspects": 4103,
+          "outstanding_cr": 664.4
+        },
+        {
+          "div_code": "DIV501034",
+          "div_name": "JAJMAU",
+          "consumers": 49914,
+          "billing_eff": 74.7717760239398,
+          "coll_eff": 82.26364076457298,
+          "atc_loss": 38.49001477837505,
+          "theft_suspects": 1652,
+          "outstanding_cr": 595.2
+        },
+        {
+          "div_code": "DIV501015",
+          "div_name": "ZAREEB CHOUKI",
+          "consumers": 56279,
+          "billing_eff": 100.0,
+          "coll_eff": 62.38885123527338,
+          "atc_loss": 37.61114876472662,
+          "theft_suspects": 2912,
+          "outstanding_cr": 79.2
+        },
+        {
+          "div_code": "DIV501023",
+          "div_name": "GUMTI",
+          "consumers": 32229,
+          "billing_eff": 74.73553478961296,
+          "coll_eff": 86.1282435103629,
+          "atc_loss": 35.631596607630165,
+          "theft_suspects": 1059,
+          "outstanding_cr": 163.7
+        },
+        {
+          "div_code": "DIV501024",
+          "div_name": "KIDWAI NAGAR",
+          "consumers": 68458,
+          "billing_eff": 100.0,
+          "coll_eff": 68.70013074155061,
+          "atc_loss": 31.299869258449387,
+          "theft_suspects": 2905,
+          "outstanding_cr": 262.8
+        },
+        {
+          "div_code": "DIV501033",
+          "div_name": "HARRIS GANJ",
+          "consumers": 69463,
+          "billing_eff": 89.06219718236221,
+          "coll_eff": 79.64755422093461,
+          "atc_loss": 29.064138208822357,
+          "theft_suspects": 2927,
+          "outstanding_cr": 290.6
+        },
+        {
+          "div_code": "DIV501042",
+          "div_name": "RATANPUR",
+          "consumers": 58531,
+          "billing_eff": 93.26551335543408,
+          "coll_eff": 76.75530515784324,
+          "atc_loss": 28.41377061700754,
+          "theft_suspects": 5470,
+          "outstanding_cr": 147.6
+        },
+        {
+          "div_code": "DIV501035",
+          "div_name": "NAUBASTA",
+          "consumers": 55317,
+          "billing_eff": 94.26147289998688,
+          "coll_eff": 77.99913550027843,
+          "atc_loss": 26.476866028181,
+          "theft_suspects": 4169,
+          "outstanding_cr": 132.6
+        },
+        {
+          "div_code": "DIV501032",
+          "div_name": "HANSPURAM",
+          "consumers": 60637,
+          "billing_eff": 100.0,
+          "coll_eff": 74.14477965785949,
+          "atc_loss": 25.85522034214052,
+          "theft_suspects": 3697,
+          "outstanding_cr": 97.6
+        },
+        {
+          "div_code": "DIV501026",
+          "div_name": "WORLDBANK BARRA",
+          "consumers": 49134,
+          "billing_eff": 100.0,
+          "coll_eff": 76.51092239100883,
+          "atc_loss": 23.48907760899117,
+          "theft_suspects": 2814,
+          "outstanding_cr": 137.6
+        },
+        {
+          "div_code": "DIV501044",
+          "div_name": "VIKAS NAGAR",
+          "consumers": 43525,
+          "billing_eff": 100.0,
+          "coll_eff": 76.63307577014514,
+          "atc_loss": 23.366924229854856,
+          "theft_suspects": 2751,
+          "outstanding_cr": 129.0
+        },
+        {
+          "div_code": "DIV501031",
+          "div_name": "DAHELI SUJANPUR",
+          "consumers": 77910,
+          "billing_eff": 100.0,
+          "coll_eff": 76.69656103145034,
+          "atc_loss": 23.30343896854966,
+          "theft_suspects": 5854,
+          "outstanding_cr": 174.2
+        },
+        {
+          "div_code": "DIV501022",
+          "div_name": "GOVIND NAGAR",
+          "consumers": 49661,
+          "billing_eff": 100.0,
+          "coll_eff": 79.06221766997989,
+          "atc_loss": 20.93778233002012,
+          "theft_suspects": 2113,
+          "outstanding_cr": 193.0
+        },
+        {
+          "div_code": "DIV501043",
+          "div_name": "SARVODAYA NAGAR",
+          "consumers": 49584,
+          "billing_eff": 100.0,
+          "coll_eff": 79.65913108639853,
+          "atc_loss": 20.340868913601472,
+          "theft_suspects": 2806,
+          "outstanding_cr": 121.7
+        },
+        {
+          "div_code": "DIV501014",
+          "div_name": "PHOOL BAGH",
+          "consumers": 79861,
+          "billing_eff": 100.0,
+          "coll_eff": 82.21805753273685,
+          "atc_loss": 17.781942467263146,
+          "theft_suspects": 2554,
+          "outstanding_cr": -982.5
+        }
+      ],
+      "feeders": [
+        {
+          "feeder": "UPSIDC PARK",
+          "consumers": 92,
+          "billing_eff": 1.499600268910006,
+          "coll_eff": 99.6904712945072,
+          "atc_loss": 98.50504142438992,
+          "theft_suspects": 1
+        },
+        {
+          "feeder": "KESHAVPURAM SUBSTATION FEEDER",
+          "consumers": 58,
+          "billing_eff": 7.898554727055142,
+          "coll_eff": 53.89421808910728,
+          "atc_loss": 95.7431356895134,
+          "theft_suspects": 4
+        },
+        {
+          "feeder": "NEW SAKET NAGAR",
+          "consumers": 1120,
+          "billing_eff": 5.065260833615415,
+          "coll_eff": 86.29977960265627,
+          "atc_loss": 95.62869106429022,
+          "theft_suspects": 94
+        },
+        {
+          "feeder": "BARA SIROHI",
+          "consumers": 2651,
+          "billing_eff": 5.857916112744237,
+          "coll_eff": 77.97028515199705,
+          "atc_loss": 95.43256610292856,
+          "theft_suspects": 112
+        },
+        {
+          "feeder": "GOLF CLUB",
+          "consumers": 69,
+          "billing_eff": 7.71015564738292,
+          "coll_eff": 82.96210145519053,
+          "atc_loss": 93.60349284946508,
+          "theft_suspects": 5
+        },
+        {
+          "feeder": "IIA BHAWAN",
+          "consumers": 143,
+          "billing_eff": 13.94617100914556,
+          "coll_eff": 80.06119146428253,
+          "atc_loss": 88.8345293264317,
+          "theft_suspects": 11
+        },
+        {
+          "feeder": "JK JUTE MILL",
+          "consumers": 511,
+          "billing_eff": 13.298518570677992,
+          "coll_eff": 94.62973196792888,
+          "atc_loss": 87.41564752086217,
+          "theft_suspects": 24
+        },
+        {
+          "feeder": "REGEANCY HOSPITAL",
+          "consumers": 88,
+          "billing_eff": 13.89356532356532,
+          "coll_eff": 92.77530419735528,
+          "atc_loss": 87.11020250720401,
+          "theft_suspects": 7
+        },
+        {
+          "feeder": "HYUNDAI / G 29",
+          "consumers": 177,
+          "billing_eff": 15.974405700980736,
+          "coll_eff": 98.26433880918113,
+          "atc_loss": 84.30285585923515,
+          "theft_suspects": 4
+        },
+        {
+          "feeder": "JAGAI PURWA",
+          "consumers": 2182,
+          "billing_eff": 19.143346052627788,
+          "coll_eff": 87.65924487460278,
+          "atc_loss": 83.2190874065344,
+          "theft_suspects": 53
+        },
+        {
+          "feeder": "TEEN KHAMBA",
+          "consumers": 316,
+          "billing_eff": 24.233976511311656,
+          "coll_eff": 86.48462558417675,
+          "atc_loss": 79.04133615003477,
+          "theft_suspects": 16
+        },
+        {
+          "feeder": "DY KA PARAV",
+          "consumers": 5177,
+          "billing_eff": 30.50105453140064,
+          "coll_eff": 68.81862258168384,
+          "atc_loss": 79.00959439860182,
+          "theft_suspects": 166
+        },
+        {
+          "feeder": "SHYAM NAGAR",
+          "consumers": 2656,
+          "billing_eff": 29.881261443695458,
+          "coll_eff": 74.50888537670231,
+          "atc_loss": 77.73580516180421,
+          "theft_suspects": 215
+        },
+        {
+          "feeder": "SARVODAYA NAGAR SUBSTATION FEEDER",
+          "consumers": 2089,
+          "billing_eff": 28.136307435969915,
+          "coll_eff": 81.81224246934936,
+          "atc_loss": 76.98105593856272,
+          "theft_suspects": 76
+        },
+        {
+          "feeder": "SHANKER GANJ",
+          "consumers": 940,
+          "billing_eff": 32.22890107657933,
+          "coll_eff": 71.69959387345239,
+          "atc_loss": 76.8920088182159,
+          "theft_suspects": 32
+        },
+        {
+          "feeder": "GALLA GODAM",
+          "consumers": 754,
+          "billing_eff": 28.440854842651905,
+          "coll_eff": 82.80556236939542,
+          "atc_loss": 76.44939020487867,
+          "theft_suspects": 19
+        },
+        {
+          "feeder": "MALL ROAD",
+          "consumers": 2048,
+          "billing_eff": 31.02838578365667,
+          "coll_eff": 83.16308457263985,
+          "atc_loss": 74.19583728921265,
+          "theft_suspects": 83
+        },
+        {
+          "feeder": "E-BLOCK G27",
+          "consumers": 87,
+          "billing_eff": 29.962958076940104,
+          "coll_eff": 88.64329783050779,
+          "atc_loss": 73.43984583302779,
+          "theft_suspects": 2
+        },
+        {
+          "feeder": "RIZVI ROAD",
+          "consumers": 1146,
+          "billing_eff": 44.23942425665869,
+          "coll_eff": 62.66360644106771,
+          "atc_loss": 72.27798129201315,
+          "theft_suspects": 18
+        },
+        {
+          "feeder": "FIRE BRIGADE FEEDER",
+          "consumers": 602,
+          "billing_eff": 28.75262156404476,
+          "coll_eff": 98.38164164358064,
+          "atc_loss": 71.7126988897266,
+          "theft_suspects": 19
+        }
+      ],
+      "exception_reasons": [
+        {
+          "reason": "Meter not downloadable",
+          "count": 254018
+        },
+        {
+          "reason": "Port Dirty/port Faulty",
+          "count": 37959
+        },
+        {
+          "reason": "On height/non accessible",
+          "count": 14666
+        },
+        {
+          "reason": "Port not Available",
+          "count": 8142
+        },
+        {
+          "reason": "Seal at Optical port",
+          "count": 5782
+        }
+      ],
+      "payment_modes": [
+        {
+          "mode": "CASH",
+          "count": 208066
+        },
+        {
+          "mode": "IPYG",
+          "count": 149023
+        },
+        {
+          "mode": "UPI",
+          "count": 78266
+        },
+        {
+          "mode": "CCRD",
+          "count": 50168
+        },
+        {
+          "mode": "OTHS",
+          "count": 8180
+        },
+        {
+          "mode": "NEFT",
+          "count": 2423
+        },
+        {
+          "mode": "EWALET01",
+          "count": 932
+        },
+        {
+          "mode": "P001",
+          "count": 900
+        }
+      ],
+      "causes_by_division": [
+        {
+          "div_code": "DIV501031",
+          "div_name": "DAHELI SUJANPUR",
+          "theft_suspects": 5854,
+          "theft_pct": 7.5,
+          "no_meter": 12758,
+          "estimated_bills": 2076
+        },
+        {
+          "div_code": "DIV501042",
+          "div_name": "RATANPUR",
+          "theft_suspects": 5470,
+          "theft_pct": 9.3,
+          "no_meter": 11784,
+          "estimated_bills": 2257
+        },
+        {
+          "div_code": "DIV501041",
+          "div_name": "KALYANPUR",
+          "theft_suspects": 4497,
+          "theft_pct": 6.9,
+          "no_meter": 9457,
+          "estimated_bills": 2198
+        },
+        {
+          "div_code": "DIV501035",
+          "div_name": "NAUBASTA",
+          "theft_suspects": 4169,
+          "theft_pct": 7.5,
+          "no_meter": 13337,
+          "estimated_bills": 1130
+        },
+        {
+          "div_code": "DIV501012",
+          "div_name": "ELECTRICITY HOUSE",
+          "theft_suspects": 4103,
+          "theft_pct": 5.3,
+          "no_meter": 34046,
+          "estimated_bills": 942
+        },
+        {
+          "div_code": "DIV501032",
+          "div_name": "HANSPURAM",
+          "theft_suspects": 3697,
+          "theft_pct": 6.1,
+          "no_meter": 9334,
+          "estimated_bills": 1922
+        },
+        {
+          "div_code": "DIV501013",
+          "div_name": "NAWABGANJ",
+          "theft_suspects": 3341,
+          "theft_pct": 6.6,
+          "no_meter": 15977,
+          "estimated_bills": 1357
+        },
+        {
+          "div_code": "DIV501033",
+          "div_name": "HARRIS GANJ",
+          "theft_suspects": 2927,
+          "theft_pct": 4.2,
+          "no_meter": 20240,
+          "estimated_bills": 2933
+        },
+        {
+          "div_code": "DIV501015",
+          "div_name": "ZAREEB CHOUKI",
+          "theft_suspects": 2912,
+          "theft_pct": 5.2,
+          "no_meter": 27779,
+          "estimated_bills": 459
+        },
+        {
+          "div_code": "DIV501024",
+          "div_name": "KIDWAI NAGAR",
+          "theft_suspects": 2905,
+          "theft_pct": 4.2,
+          "no_meter": 22959,
+          "estimated_bills": 2952
+        },
+        {
+          "div_code": "DIV501026",
+          "div_name": "WORLDBANK BARRA",
+          "theft_suspects": 2814,
+          "theft_pct": 5.7,
+          "no_meter": 7121,
+          "estimated_bills": 1717
+        },
+        {
+          "div_code": "DIV501043",
+          "div_name": "SARVODAYA NAGAR",
+          "theft_suspects": 2806,
+          "theft_pct": 5.7,
+          "no_meter": 13794,
+          "estimated_bills": 1460
+        },
+        {
+          "div_code": "DIV501044",
+          "div_name": "VIKAS NAGAR",
+          "theft_suspects": 2751,
+          "theft_pct": 6.3,
+          "no_meter": 8349,
+          "estimated_bills": 1771
+        },
+        {
+          "div_code": "DIV501014",
+          "div_name": "PHOOL BAGH",
+          "theft_suspects": 2554,
+          "theft_pct": 3.2,
+          "no_meter": 35983,
+          "estimated_bills": 2961
+        },
+        {
+          "div_code": "DIV501011",
+          "div_name": "AALOO MANDI",
+          "theft_suspects": 2550,
+          "theft_pct": 4.8,
+          "no_meter": 22307,
+          "estimated_bills": 895
+        },
+        {
+          "div_code": "DIV501022",
+          "div_name": "GOVIND NAGAR",
+          "theft_suspects": 2113,
+          "theft_pct": 4.3,
+          "no_meter": 12025,
+          "estimated_bills": 1905
+        },
+        {
+          "div_code": "DIV501034",
+          "div_name": "JAJMAU",
+          "theft_suspects": 1652,
+          "theft_pct": 3.3,
+          "no_meter": 12272,
+          "estimated_bills": 1625
+        },
+        {
+          "div_code": "DIV501025",
+          "div_name": "PARAG DAIRY",
+          "theft_suspects": 1234,
+          "theft_pct": 3.5,
+          "no_meter": 13619,
+          "estimated_bills": 1033
+        },
+        {
+          "div_code": "DIV501023",
+          "div_name": "GUMTI",
+          "theft_suspects": 1059,
+          "theft_pct": 3.3,
+          "no_meter": 13882,
+          "estimated_bills": 899
+        },
+        {
+          "div_code": "DIV501021",
+          "div_name": "DADA NAGAR",
+          "theft_suspects": 932,
+          "theft_pct": 5.1,
+          "no_meter": 4819,
+          "estimated_bills": 622
+        }
+      ]
+    }
+  }
+}

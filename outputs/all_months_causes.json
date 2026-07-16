@@ -1,0 +1,44 @@
+[
+  {
+    "consumers": 1093344,
+    "in_service": 770950,
+    "theft_suspects": 76248,
+    "estimated_bills": 31554,
+    "no_meter": 320935,
+    "faulty_meters": 3578,
+    "prepaid": 278737,
+    "cash_payers": 221477,
+    "consumers_with_arrears": 605723,
+    "outstanding_cr": 4096.0,
+    "lpsc_cr": 2748.0,
+    "month": "March"
+  },
+  {
+    "consumers": 1096702,
+    "in_service": 773423,
+    "theft_suspects": 66501,
+    "estimated_bills": 32808,
+    "no_meter": 321177,
+    "faulty_meters": 3411,
+    "prepaid": 295810,
+    "cash_payers": 103345,
+    "consumers_with_arrears": 587107,
+    "outstanding_cr": 4136.0,
+    "lpsc_cr": 2763.0,
+    "month": "April"
+  },
+  {
+    "consumers": 1100263,
+    "in_service": 775788,
+    "theft_suspects": 60340,
+    "estimated_bills": 33114,
+    "no_meter": 321842,
+    "faulty_meters": 3179,
+    "prepaid": 142188,
+    "cash_payers": 208066,
+    "consumers_with_arrears": 604301,
+    "outstanding_cr": 4195.0,
+    "lpsc_cr": 2787.0,
+    "month": "May"
+  }
+]

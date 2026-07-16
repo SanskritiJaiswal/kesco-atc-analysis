@@ -1,0 +1,9 @@
+{
+  "month": "March",
+  "billing_eff_pct": 89.8,
+  "collection_eff_pct": 72.0,
+  "atc_loss_pct": 35.3,
+  "input_matched_mu": 139.4,
+  "demand_cr": 214.7,
+  "collected_cr": 154.6
+}

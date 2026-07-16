@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KESCO AT&C Loss Analysis · Data Control Center</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+<style>
+  :root{
+    --navy:#163a8a; --red:#e11d2a; --orange:#f26a35; --yellow:#fbd524;
+    --teal:#1baf7a; --violet:#6d5ae0; --bg:#eef1f5; --card:#fff;
+    --line:#e3e7ec; --line2:#eef1f5; --ink:#1f2733; --ink2:#5b6675; --ink3:#8a94a3;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+  .topbar{background:var(--navy);color:#fff;padding:10px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:12.5px}
+  .topbar .brand{font-weight:600;letter-spacing:.4px;display:flex;align-items:center;gap:8px}
+  .topbar .ctx{background:var(--yellow);color:#1a2b5e;padding:4px 13px;border-radius:6px;font-weight:600}
+  .hero{background:var(--card);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;border-bottom:3px solid var(--red)}
+  .hero h1{font-size:21px;font-weight:700;color:var(--navy);letter-spacing:-0.3px}
+  .hero .tag{color:var(--ink2);font-size:12.5px;margin-top:2px}
+  .hero .formula{color:var(--ink3);font-size:11px;margin-top:6px;font-family:ui-monospace,monospace}
+  .seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px}
+  .seg button{background:transparent;border:none;color:var(--ink2);padding:8px 20px;border-radius:999px;cursor:pointer;font-size:13.5px;font-weight:600;transition:.18s}
+  .seg button.on{background:var(--red);color:#fff;box-shadow:0 2px 8px rgba(225,29,42,.3)}
+  .wrap{max-width:1140px;margin:0 auto;padding:20px 22px 60px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin-bottom:18px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 17px;border-top:3px solid var(--navy);transition:transform .15s,box-shadow .15s}
+  .kpi:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(22,58,138,.10)}
+  .kpi.red{border-top-color:var(--red)} .kpi.orange{border-top-color:var(--orange)}
+  .kpi .lab{color:var(--ink3);font-size:11px;text-transform:uppercase;letter-spacing:.5px;font-weight:600;display:flex;align-items:center;gap:6px}
+  .kpi .val{font-size:29px;font-weight:700;margin-top:5px;letter-spacing:-0.5px;color:var(--navy);font-variant-numeric:tabular-nums}
+  .kpi .val small{font-size:14px;color:var(--ink3);font-weight:600}
+  .kpi.red .val{color:var(--red)} .kpi.orange .val{color:var(--orange)}
+  .kpi .delta{font-size:11.5px;margin-top:3px;font-weight:600}
+  .up{color:var(--red)} .down{color:var(--teal)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+  .card.full{grid-column:1/-1}
+  .chead{padding:10px 17px;font-size:13px;font-weight:700;color:#fff;display:flex;align-items:center;gap:8px;letter-spacing:.3px}
+  .chead.navy{background:var(--navy)} .chead.orange{background:var(--orange)}
+  .chead .right{margin-left:auto;display:flex;gap:6px}
+  .chead .tgl{background:rgba(255,255,255,.18);border:none;color:#fff;font-size:11px;font-weight:600;padding:4px 11px;border-radius:6px;cursor:pointer;transition:.15s}
+  .chead .tgl.on{background:#fff;color:var(--navy)}
+  .cbody{padding:15px 17px}
+  .chartbox{position:relative;width:100%;height:270px}
+  .chartbox.tall{height:420px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line2)}
+  th{color:var(--ink3);font-weight:600;font-size:10.5px;text-transform:uppercase;letter-spacing:.4px;cursor:pointer;user-select:none}
+  th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+  th:hover{color:var(--navy)}
+  tbody tr{cursor:pointer;transition:background .12s}
+  tbody tr:hover{background:#f7f9fc}
+  .barwrap{display:inline-block;width:46px;height:7px;background:var(--line2);border-radius:4px;vertical-align:middle;margin-left:7px;overflow:hidden}
+  .barfill{display:block;height:100%;background:var(--red);border-radius:4px}
+  .search{width:100%;padding:7px 11px;border:1px solid var(--line);border-radius:7px;font-size:12.5px;margin-bottom:10px;outline:none}
+  .search:focus{border-color:var(--navy)}
+  .foot{color:var(--ink3);font-size:11.5px;margin-top:26px;line-height:1.75;background:var(--card);border-radius:11px;padding:16px 18px;border:1px solid var(--line)}
+  .foot b{color:var(--ink2)}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:11.5px;color:var(--ink2)}
+  .legend span{display:flex;align-items:center;gap:5px}
+  .sw{width:11px;height:11px;border-radius:3px;display:inline-block}
+  @media(max-width:780px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <span class="brand"><i class="ti ti-bolt"></i> KESCO · DATA CONTROL CENTER</span>
+    <span class="ctx" id="ctx">AT&C Loss Analysis · Mar–May 2026</span>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Revenue Loss &amp; AT&amp;C Gap Analysis</h1>
+      <div class="tag">Insight. Intelligence. Impact. — company, division &amp; feeder-level loss diagnosis</div>
+      <div class="formula">AT&amp;C Loss % = (1 − Billing Efficiency × Collection Efficiency) × 100</div>
+    </div>
+    <div class="seg" id="monthseg"></div>
+  </div>
+
+  <div class="wrap">
+    <div class="kpis" id="kpis"></div>
+
+    <div class="grid">
+      <div class="card full">
+        <div class="chead orange"><i class="ti ti-chart-line"></i> THREE-MONTH TRENDS
+          <span class="right">
+            <button class="tgl on" data-metric="eff">Efficiency</button>
+            <button class="tgl" data-metric="theft">Theft &amp; arrears</button>
+          </span>
+        </div>
+        <div class="cbody">
+          <div class="chartbox"><canvas id="trendChart" role="img" aria-label="Three month trend chart">Trend of billing, collection and AT&C loss.</canvas></div>
+          <div class="legend" id="trendLegend"></div>
+        </div>
+      </div>
+
+      <div class="card full">
+        <div class="chead navy"><i class="ti ti-chart-bar"></i> AT&amp;C LOSS BY DIVISION
+          <span class="right"><button class="tgl on" data-sort="atc">By AT&C</button><button class="tgl" data-sort="coll">By collection</button></span>
+        </div>
+        <div class="cbody"><div class="chartbox tall"><canvas id="divChart" role="img" aria-label="AT&C loss by division">AT&C loss for all divisions.</canvas></div></div>
+      </div>
+
+      <div class="card">
+        <div class="chead navy"><i class="ti ti-map-pin"></i> DIVISION DETAIL</div>
+        <div class="cbody"><div style="overflow-x:auto"><table id="divTable"></table></div></div>
+      </div>
+
+      <div class="card">
+        <div class="chead navy"><i class="ti ti-bolt"></i> HIGHEST-LOSS FEEDERS</div>
+        <div class="cbody">
+          <input class="search" id="feedSearch" placeholder="Search feeder…">
+          <div style="overflow-x:auto;max-height:340px;overflow-y:auto"><table id="feedTable"></table></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="chead orange"><i class="ti ti-alert-octagon"></i> LOSS CAUSE CONTRIBUTION</div>
+        <div class="cbody"><div class="chartbox"><canvas id="causeChart" role="img" aria-label="Loss cause contribution">Theft, estimated bills, no-meter and faulty meters.</canvas></div></div>
+      </div>
+
+      <div class="card">
+        <div class="chead orange"><i class="ti ti-tool"></i> METERING FAILURE REASONS</div>
+        <div class="cbody"><div class="chartbox"><canvas id="reasonChart" role="img" aria-label="Meter exception reasons">Top meter exception reasons.</canvas></div></div>
+      </div>
+
+      <div class="card">
+        <div class="chead orange"><i class="ti ti-credit-card"></i> PAYMENT MODE MIX</div>
+        <div class="cbody"><div class="chartbox"><canvas id="payChart" role="img" aria-label="Payment mode mix">Payment mode distribution.</canvas></div></div>
+      </div>
+
+      <div class="card">
+        <div class="chead navy"><i class="ti ti-users"></i> THEFT SUSPECTS BY DIVISION</div>
+        <div class="cbody"><div class="chartbox"><canvas id="theftDivChart" role="img" aria-label="Theft suspects by division">Theft suspects per division.</canvas></div></div>
+      </div>
+    </div>
+
+    <div class="foot" id="foot"></div>
+  </div>
+
+<script>
+const barValueLabel={
+  id:"barValueLabel",
+  afterDatasetsDraw(chart,args,opts){
+    if(!opts||!opts.on)return;
+    const{ctx}=chart;ctx.save();
+    ctx.font="600 11px -apple-system,Segoe UI,Roboto,sans-serif";
+    ctx.fillStyle="#5b6675";ctx.textBaseline="middle";
+    chart.data.datasets.forEach((ds,di)=>{
+      chart.getDatasetMeta(di).data.forEach((bar,i)=>{
+        const v=ds.data[i];if(v==null)return;
+        const txt=opts.fmt?opts.fmt(v):v;
+        ctx.textAlign="left";
+        ctx.fillText(txt,bar.x+6,bar.y);
+      });
+    });
+    ctx.restore();
+  }
+};
+Chart.register(barValueLabel);
+const MONTHS=["March","April","May"];
+const C={navy:"#163a8a",red:"#e11d2a",orange:"#f26a35",yellow:"#fbd524",teal:"#1baf7a",violet:"#6d5ae0",ink2:"#5b6675",line:"#e3e7ec"};
+let DATA=null,current="May",trendMode="eff",divSort="atc",feedSort={key:"atc_loss",dir:-1},feedFilter="";
+let trendChart,divChart,causeChart,reasonChart,payChart,theftDivChart;
+
+const pct=v=>(v===""||v==null||isNaN(v))?"—":(+v).toFixed(1)+"%";
+const num=v=>(v===""||v==null||isNaN(v))?"—":Math.round(+v).toLocaleString();
+const rowOf=(arr,m)=>arr.find(r=>r.month===m);
+const lossColor=v=>v>=55?"#e11d2a":v>=40?"#f26a35":v>=28?"#eda100":"#1baf7a";
+
+function renderKPIs(){
+  const s=rowOf(DATA.summary,current);
+  const idx=MONTHS.indexOf(current),prev=idx>0?rowOf(DATA.summary,MONTHS[idx-1]):null;
+  function d(cur,pv,inv){if(pv==null)return"";const diff=(+cur)-(+pv);if(Math.abs(diff)<0.05)return'<span class="delta">±0</span>';
+    const worse=inv?diff<0:diff>0;const arrow=diff>0?"▲":"▼";
+    return `<span class="delta ${worse?'up':'down'}">${arrow} ${Math.abs(diff).toFixed(1)} vs ${MONTHS[idx-1].slice(0,3)}</span>`;}
+  const cards=[
+    {lab:'<i class="ti ti-alert-triangle"></i> AT&C loss',v:s.atc_loss_pct,suf:"%",cls:"red",dec:1,delta:d(s.atc_loss_pct,prev&&prev.atc_loss_pct,false)},
+    {lab:'<i class="ti ti-file-invoice"></i> Billing eff',v:s.billing_eff_pct,suf:"%",cls:"",dec:1,delta:d(s.billing_eff_pct,prev&&prev.billing_eff_pct,true)},
+    {lab:'<i class="ti ti-cash"></i> Collection eff',v:s.collection_eff_pct,suf:"%",cls:"",dec:1,delta:d(s.collection_eff_pct,prev&&prev.collection_eff_pct,true)},
+    {lab:'<i class="ti ti-plug"></i> Energy input',v:s.input_matched_mu,suf:" MU",cls:"orange",dec:1,delta:""},
+    {lab:'<i class="ti ti-user-x"></i> Theft suspects',v:s.theft_suspects,suf:"",cls:"",dec:0,delta:d(s.theft_suspects/1000,prev&&prev.theft_suspects/1000,false)},
+    {lab:'<i class="ti ti-receipt"></i> Outstanding',v:s.outstanding_cr,suf:" cr",cls:"red",dec:0,delta:"",pre:"₹"},
+  ];
+  document.getElementById("kpis").innerHTML=cards.map((c,i)=>
+    `<div class="kpi ${c.cls}"><div class="lab">${c.lab}</div><div class="val" id="kpi${i}">0</div>${c.delta}</div>`).join("");
+  cards.forEach((c,i)=>{const el=document.getElementById("kpi"+i);
+    const small=c.suf.includes("MU")||c.suf.includes("cr");const t0=performance.now(),dur=650;
+    function step(t){const p=Math.min(1,(t-t0)/dur);const v=(+c.v)*(1-Math.pow(1-p,3));
+      const txt=c.dec?v.toFixed(c.dec):Math.round(v).toLocaleString();
+      el.innerHTML=(c.pre||"")+txt+(small?'<small>'+c.suf+'</small>':c.suf);
+      if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);});
+}
+
+function renderTrend(){
+  const lab=DATA.summary.map(r=>r.month);
+  if(trendChart)trendChart.destroy();
+  let ds,leg;
+  if(trendMode==="eff"){
+    ds=[{type:"line",label:"Billing %",data:DATA.summary.map(r=>r.billing_eff_pct),borderColor:C.navy,backgroundColor:C.navy,tension:.35,borderWidth:3,pointRadius:5,pointHoverRadius:7},
+      {type:"line",label:"Collection %",data:DATA.summary.map(r=>r.collection_eff_pct),borderColor:C.teal,backgroundColor:C.teal,tension:.35,borderWidth:3,pointRadius:5,borderDash:[6,4]},
+      {type:"bar",label:"AT&C loss %",data:DATA.summary.map(r=>r.atc_loss_pct),backgroundColor:"rgba(225,29,42,.18)",borderColor:C.red,borderWidth:1.5,borderRadius:5,barThickness:40}];
+    leg=[["Billing %",C.navy],["Collection %",C.teal],["AT&C loss %",C.red]];
+  }else{
+    ds=[{type:"bar",label:"Theft suspects",data:DATA.summary.map(r=>r.theft_suspects),backgroundColor:C.orange,borderRadius:5,barThickness:34,yAxisID:"y"},
+      {type:"line",label:"Outstanding (₹cr)",data:DATA.summary.map(r=>r.outstanding_cr),borderColor:C.violet,backgroundColor:C.violet,tension:.35,borderWidth:3,pointRadius:5,yAxisID:"y1"}];
+    leg=[["Theft suspects",C.orange],["Outstanding ₹cr",C.violet]];
+  }
+  trendChart=new Chart(document.getElementById("trendChart"),{data:{labels:lab,datasets:ds},
+    options:{responsive:true,maintainAspectRatio:false,interaction:{mode:"index",intersect:false},
+      scales:trendMode==="eff"
+        ?{y:{min:0,max:100,grid:{color:C.line},ticks:{color:C.ink2,callback:v=>v+"%"}},x:{grid:{display:false},ticks:{color:C.ink2,font:{weight:"600"}}}}
+        :{y:{position:"left",grid:{color:C.line},ticks:{color:C.ink2}},y1:{position:"right",grid:{display:false},ticks:{color:C.ink2}},x:{grid:{display:false},ticks:{color:C.ink2,font:{weight:"600"}}}},
+      plugins:{legend:{display:false},tooltip:{backgroundColor:C.navy,padding:10,cornerRadius:8}},animation:{duration:700}}});
+  document.getElementById("trendLegend").innerHTML=leg.map(l=>`<span><span class="sw" style="background:${l[1]}"></span>${l[0]}</span>`).join("");
+}
+
+function renderDivChart(){
+  let rows=[...DATA.months[current].divisions];
+  rows.sort((a,b)=> divSort==="atc" ? b.atc_loss-a.atc_loss : a.coll_eff-b.coll_eff);
+  if(divChart)divChart.destroy();
+  const vals=rows.map(r=> divSort==="atc"? r.atc_loss : r.coll_eff);
+  divChart=new Chart(document.getElementById("divChart"),{
+    type:"bar",
+    data:{labels:rows.map(r=>r.div_name),datasets:[{
+      label:divSort==="atc"?"AT&C loss %":"Collection %",data:vals,
+      backgroundColor:rows.map(r=> divSort==="atc"? lossColor(r.atc_loss) : (r.coll_eff<50?"#e11d2a":r.coll_eff<70?"#f26a35":"#1baf7a")),
+      borderRadius:4,barThickness:14,categoryPercentage:.9,barPercentage:.92}]},
+    options:{indexAxis:"y",responsive:true,maintainAspectRatio:false,
+      layout:{padding:{right:42}},
+      scales:{x:{grid:{color:C.line},ticks:{color:C.ink2,callback:v=>v+"%"},max:108,beginAtZero:true},
+              y:{grid:{display:false},ticks:{color:"#2b3442",font:{size:10.5}}}},
+      plugins:{legend:{display:false},barValueLabel:{on:true,fmt:v=>v.toFixed(1)+"%"},
+        tooltip:{backgroundColor:C.navy,padding:9,cornerRadius:8,callbacks:{label:c=>` ${c.parsed.x.toFixed(1)}%`}}},
+      animation:{duration:650}}});
+}
+
+function renderDivTable(){
+  const rows=[...DATA.months[current].divisions].sort((a,b)=>b.atc_loss-a.atc_loss).slice(0,10);
+  const max=Math.max(...rows.map(r=>r.atc_loss));
+  let h=`<thead><tr><th>Division</th><th class="num">Coll&nbsp;%</th><th class="num">AT&C&nbsp;%</th><th class="num">Theft</th></tr></thead><tbody>`;
+  h+=rows.map(r=>{const w=Math.max(6,(r.atc_loss/max)*46);
+    return `<tr onclick="drill('Division','${(r.div_name||'').replace(/'/g,'')}')"><td>${r.div_name}</td><td class="num">${pct(r.coll_eff)}</td>
+    <td class="num">${pct(r.atc_loss)}<span class="barwrap"><span class="barfill" style="width:${w}px"></span></span></td><td class="num">${num(r.theft_suspects)}</td></tr>`;}).join("");
+  document.getElementById("divTable").innerHTML=h+"</tbody>";
+}
+
+function renderFeed(){
+  let rows=[...DATA.months[current].feeders];
+  if(feedFilter)rows=rows.filter(r=>(r.feeder||"").toLowerCase().includes(feedFilter));
+  rows.sort((a,b)=>(a[feedSort.key]>b[feedSort.key]?1:-1)*feedSort.dir);rows=rows.slice(0,15);
+  const arrow=k=>feedSort.key===k?(feedSort.dir<0?" ▼":" ▲"):"";
+  let h=`<thead><tr><th onclick="sortFeed('feeder')">Feeder${arrow('feeder')}</th>
+    <th class="num" onclick="sortFeed('billing_eff')">Bill%${arrow('billing_eff')}</th>
+    <th class="num" onclick="sortFeed('atc_loss')">AT&C%${arrow('atc_loss')}</th>
+    <th class="num" onclick="sortFeed('theft_suspects')">Theft${arrow('theft_suspects')}</th></tr></thead><tbody>`;
+  h+=rows.map(r=>`<tr onclick="drill('Feeder','${(r.feeder||'').replace(/'/g,'')}')"><td>${r.feeder}</td><td class="num">${pct(r.billing_eff)}</td>
+    <td class="num">${pct(r.atc_loss)}</td><td class="num">${num(r.theft_suspects)}</td></tr>`).join("");
+  document.getElementById("feedTable").innerHTML=h+"</tbody>";
+}
+window.sortFeed=k=>{if(feedSort.key===k)feedSort.dir*=-1;else feedSort={key:k,dir:k==="feeder"?1:-1};renderFeed();};
+window.drill=(lvl,name)=>{const el=document.getElementById("ctx");el.dataset.base=el.dataset.base||el.textContent;
+  el.textContent=`${lvl}: ${name}`;clearTimeout(window._dt);window._dt=setTimeout(()=>el.textContent=el.dataset.base,2400);};
+
+function renderCause(){
+  const c=DATA.causes.find(r=>r.month===current);
+  if(causeChart)causeChart.destroy();
+  const items=[["Theft suspects",c.theft_suspects,C.red],["No meter record",c.no_meter,C.orange],
+    ["Estimated bills",c.estimated_bills,C.violet],["Faulty meters",c.faulty_meters,C.teal]];
+  causeChart=new Chart(document.getElementById("causeChart"),{
+    type:"bar",
+    data:{labels:items.map(i=>i[0]),datasets:[{data:items.map(i=>i[1]),backgroundColor:items.map(i=>i[2]),borderRadius:5,barThickness:24}]},
+    options:{indexAxis:"y",responsive:true,maintainAspectRatio:false,
+      layout:{padding:{right:54}},
+      scales:{x:{grid:{color:C.line},ticks:{color:C.ink2,callback:v=>v>=1000?(v/1000)+"k":v},beginAtZero:true},y:{grid:{display:false},ticks:{color:"#2b3442",font:{size:11.5}}}},
+      plugins:{legend:{display:false},barValueLabel:{on:true,fmt:v=>v>=1000?(v/1000).toFixed(0)+"k":v},
+        tooltip:{backgroundColor:C.navy,padding:9,cornerRadius:8,callbacks:{label:c=>` ${c.parsed.x.toLocaleString()} consumers`}}},
+      animation:{duration:650}}});
+}
+
+function renderReasons(){
+  const d=DATA.months[current].exception_reasons.slice(0,6);
+  if(reasonChart)reasonChart.destroy();
+  reasonChart=new Chart(document.getElementById("reasonChart"),{type:"bar",
+    data:{labels:d.map(r=>r.reason),datasets:[{label:"Consumers",data:d.map(r=>r.count),backgroundColor:C.orange,borderRadius:4,barThickness:19,hoverBackgroundColor:C.red}]},
+    options:{indexAxis:"y",responsive:true,maintainAspectRatio:false,
+      layout:{padding:{right:50}},
+      scales:{x:{grid:{color:C.line},ticks:{color:C.ink2,callback:v=>v>=1000?(v/1000)+"k":v},beginAtZero:true},y:{grid:{display:false},ticks:{color:"#2b3442",font:{size:11}}}},
+      plugins:{legend:{display:false},barValueLabel:{on:true,fmt:v=>v>=1000?(v/1000).toFixed(0)+"k":v},tooltip:{backgroundColor:C.navy,padding:9,cornerRadius:8}},animation:{duration:600}}});
+}
+
+function renderPay(){
+  const d=DATA.months[current].payment_modes.slice(0,7);
+  const cols=[C.navy,C.teal,C.orange,C.violet,C.red,C.yellow,"#888"];
+  if(payChart)payChart.destroy();
+  payChart=new Chart(document.getElementById("payChart"),{type:"doughnut",
+    data:{labels:d.map(r=>r.mode),datasets:[{data:d.map(r=>r.count),backgroundColor:cols,borderColor:"#fff",borderWidth:2,hoverOffset:8}]},
+    options:{responsive:true,maintainAspectRatio:false,cutout:"58%",
+      plugins:{legend:{position:"right",labels:{color:C.ink2,boxWidth:12,font:{size:11},padding:8}},tooltip:{backgroundColor:C.navy,padding:9,cornerRadius:8}},animation:{duration:600}}});
+}
+
+function renderTheftDiv(){
+  const rows=[...DATA.months[current].causes_by_division].sort((a,b)=>b.theft_suspects-a.theft_suspects).slice(0,8);
+  if(theftDivChart)theftDivChart.destroy();
+  theftDivChart=new Chart(document.getElementById("theftDivChart"),{type:"bar",
+    data:{labels:rows.map(r=>r.div_name),datasets:[{label:"Theft suspects",data:rows.map(r=>r.theft_suspects),backgroundColor:C.navy,borderRadius:4,barThickness:17,hoverBackgroundColor:C.red}]},
+    options:{indexAxis:"y",responsive:true,maintainAspectRatio:false,
+      layout:{padding:{right:48}},
+      scales:{x:{grid:{color:C.line},ticks:{color:C.ink2,callback:v=>v>=1000?(v/1000)+"k":v},beginAtZero:true},y:{grid:{display:false},ticks:{color:"#2b3442",font:{size:10.5}}}},
+      plugins:{legend:{display:false},barValueLabel:{on:true,fmt:v=>v.toLocaleString()},tooltip:{backgroundColor:C.navy,padding:9,cornerRadius:8}},animation:{duration:600}}});
+}
+
+function renderFoot(){
+  const s=rowOf(DATA.summary,current);
+  document.getElementById("foot").innerHTML=
+    `<b>Methodology.</b> Billing efficiency = LT energy billed ÷ matched feeder input (HT excluded as dedicated load; feeders matched by name at ~87%, capped at 100% where feeder-meter input is under-recorded). `+
+    `Collection efficiency = current collection ÷ current demand. Per-feeder figures are candidate-level pending feeder GIS codes in the energy MIS. `+
+    `<b>${current}:</b> ${num(s.matched_feeders)} feeders matched · ${num(s.zero_meter_feeders)} feeder meters recorded zero · outlier-capped, fully reproducible pipeline.`;
+}
+
+function setMonth(m){
+  current=m;
+  document.querySelectorAll("#monthseg button").forEach(b=>b.classList.toggle("on",b.dataset.m===m));
+  renderKPIs();renderDivChart();renderDivTable();renderFeed();renderCause();renderReasons();renderPay();renderTheftDiv();renderFoot();
+}
+
+function init(){
+  document.getElementById("monthseg").innerHTML=MONTHS.map(m=>`<button data-m="${m}" ${m===current?'class="on"':''}>${m}</button>`).join("");
+  document.querySelectorAll("#monthseg button").forEach(b=>b.onclick=()=>setMonth(b.dataset.m));
+  document.querySelectorAll(".chead .tgl[data-metric]").forEach(b=>b.onclick=()=>{
+    document.querySelectorAll(".chead .tgl[data-metric]").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on");trendMode=b.dataset.metric;renderTrend();});
+  document.querySelectorAll(".chead .tgl[data-sort]").forEach(b=>b.onclick=()=>{
+    document.querySelectorAll(".chead .tgl[data-sort]").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on");divSort=b.dataset.sort;renderDivChart();});
+  document.getElementById("feedSearch").oninput=e=>{feedFilter=e.target.value.toLowerCase();renderFeed();};
+  renderTrend();setMonth(current);
+}
+
+fetch("data.json").then(r=>r.json()).then(d=>{DATA=d;init();})
+  .catch(e=>{document.querySelector(".wrap").insertAdjacentHTML("beforeend",
+    `<p style="color:#e11d2a;margin-top:20px">Could not load data.json — keep it next to index.html and serve via a local server. (${e})</p>`)});
+</script>
+</body>
+</html>
